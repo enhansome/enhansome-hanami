@@ -900,8 +900,8 @@
             "id": 21829,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:59:20Z",
-            "open_issues": 58,
+            "last_commit": "2026-11-27T20:01:02Z",
+            "open_issues": 63,
             "owner": "thoughtbot",
             "repo": "factory_bot",
             "stars": 8161,
@@ -1432,7 +1432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:08:57.572Z",
+    "last_updated": "2026-11-28T17:46:31.528Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Hanami Gems and projects",
