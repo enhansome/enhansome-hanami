@@ -69,7 +69,7 @@ The goal is to help every hanami developer to build an awesome product/service.
 
 ### Pagination
 
-* [pagy](https://github.com/ddnexus/pagy) ⭐ 4,999 | 🐛 0 | 🌐 Ruby | 📅 2026-11-27 - The ultimate pagination ruby gem. [Integration to hanami](http://katafrakt.me/2018/06/01/integrating-pagy-with-hanami/).
+* [pagy](https://github.com/ddnexus/pagy) ⭐ 5,000 | 🐛 2 | 🌐 Ruby | 📅 2026-11-30 - The ultimate pagination ruby gem. [Integration to hanami](http://katafrakt.me/2018/06/01/integrating-pagy-with-hanami/).
 * [hanami-pagination](https://github.com/davydovanton/hanami-pagination) ⭐ 14 | 🐛 4 | 🌐 Ruby | 📅 2018-06-08 - Pagination gem for your hanami applications. Based on ROM::Pagination plugin.
 
 ### Events
@@ -95,7 +95,7 @@ The goal is to help every hanami developer to build an awesome product/service.
 
 * [hanami-docker](https://github.com/gruz0/hanami-docker) ⭐ 13 | 🐛 0 | 🌐 Makefile | 📅 2018-08-12 - Dockerize your Hanami application
 * [mina-hanami](https://github.com/mgrachev/mina-hanami) ⚠️ Archived - [Mina](https://github.com/mina-deploy/mina) ⭐ 4,343 | 🐛 36 | 🌐 Ruby | 📅 2024-08-01 plugin for Hanami.
-* [capistrano-hanami](https://github.com/mgrachev/capistrano-hanami) ⚠️ Archived - Hanami tasks for [Capistrano](https://github.com/capistrano/capistrano) ⭐ 13,010 | 🐛 75 | 🌐 Ruby | 📅 2026-11-02.
+* [capistrano-hanami](https://github.com/mgrachev/capistrano-hanami) ⚠️ Archived - Hanami tasks for [Capistrano](https://github.com/capistrano/capistrano) ⭐ 13,011 | 🐛 75 | 🌐 Ruby | 📅 2026-11-02.
 * [mina-proteus](https://github.com/apontini/mina-proteus) ⭐ 0 | 🐛 0 | 🌐 Ruby | 📅 2019-06-13 - [Mina](https://github.com/mina-deploy/mina) ⭐ 4,343 | 🐛 36 | 🌐 Ruby | 📅 2024-08-01 plugin for Hanami than allows you to deploy a specific application in a specific environment.
 
 ### Editors and IDE
@@ -107,9 +107,9 @@ The goal is to help every hanami developer to build an awesome product/service.
 
 ## Vanilla Libraries and Hanami
 
-* [Factory Bot](https://github.com/thoughtbot/factory_bot) ⭐ 8,162 | 🐛 63 | 🌐 Ruby | 📅 2026-11-27 - [Hanami with Factory Bot](https://gist.github.com/rafaels88/8437edababcf38ee193b2ba0265e78b9)
-* [omniauth](https://github.com/intridea/omniauth) ⭐ 8,102 | 🐛 1 | 🌐 Ruby | 📅 2026-11-27 - [Hanami with OAuth](http://codetunes.com/2016/hanami-with-oauth/)
-* [mongoid](https://github.com/mongodb/mongoid) ⭐ 3,903 | 🐛 278 | 🌐 Ruby | 📅 2026-11-25 - [github](https://github.com/michalvalasek/hanami-mongoid) ⭐ 2 | 🐛 0 | 🌐 Ruby | 📅 2016-05-23
+* [Factory Bot](https://github.com/thoughtbot/factory_bot) ⭐ 8,161 | 🐛 63 | 🌐 Ruby | 📅 2026-11-27 - [Hanami with Factory Bot](https://gist.github.com/rafaels88/8437edababcf38ee193b2ba0265e78b9)
+* [omniauth](https://github.com/intridea/omniauth) ⭐ 8,103 | 🐛 4 | 🌐 Ruby | 📅 2026-11-30 - [Hanami with OAuth](http://codetunes.com/2016/hanami-with-oauth/)
+* [mongoid](https://github.com/mongodb/mongoid) ⭐ 3,903 | 🐛 281 | 🌐 Ruby | 📅 2026-11-30 - [github](https://github.com/michalvalasek/hanami-mongoid) ⭐ 2 | 🐛 0 | 🌐 Ruby | 📅 2016-05-23
 * [letter\_opener](https://github.com/ryanb/letter_opener) ⭐ 3,836 | 🐛 2 | 🌐 Ruby | 📅 2026-04-25 - [Preview hanami emails in browser](http://blog.davydovanton.com/2016/05/21/preview-hanami-emails-in-browser/)
 * [Trailblazer](https://github.com/apotonick/trailblazer) ⭐ 3,473 | 🐛 39 | 🌐 Ruby | 📅 2026-11-24 - [Hanami with Trailblazer](https://github.com/apotonick/gemgem-hanami) ⭐ 14 | 🐛 0 | 🌐 Ruby | 📅 2016-07-13
 * [I18n](https://github.com/svenfuchs/i18n) ⭐ 1,037 | 🐛 80 | 🌐 Ruby | 📅 2026-10-24 - [From Rails to Hanami Part 3](http://rpanachi.com/2016/04/25/from-rails-to-hanami-part3-sidekiq-workers-i18n-timezone-issues-core-ext)
@@ -176,4 +176,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
