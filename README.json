@@ -931,8 +931,8 @@
             "id": 587311,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:03:13Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-01T15:30:35Z",
+            "open_issues": 6,
             "owner": "omniauth",
             "repo": "omniauth",
             "stars": 8103,
@@ -957,8 +957,8 @@
             "id": 309009,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-30T17:28:24Z",
-            "open_issues": 281,
+            "last_commit": "2026-12-01T11:01:04Z",
+            "open_issues": 279,
             "owner": "mongodb",
             "repo": "mongoid",
             "stars": 3903,
@@ -1432,7 +1432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:51:38.853Z",
+    "last_updated": "2026-12-02T07:12:37.567Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Hanami Gems and projects",
